@@ -29,6 +29,19 @@ It starts with my setup: dumbbells, a bench, bands, two Pilates balls and a lot 
 
 It also keeps a calendar, charts your progress and tells you when to go up in weight.
 
+## Use it yourself
+
+If you like it, it's yours to use. It's free and there's nothing to sign up for.
+
+**On iPhone:** open [the link](https://vfavia.github.io/gym-tracker/) in Safari, tap **Share**, then **Add to Home Screen**.
+
+**On Android:** open it in Chrome, tap the **⋮** menu, then **Add to Home screen**.
+
+It opens like any other app. Two tips:
+
+- Add it to your home screen first and log your workouts from there. What you log in the browser may not carry over.
+- Your workouts are saved only on your phone. Nobody else can see them, including me. If you delete the app or clear your browser data, they're gone.
+
 ## How it's made
 
 I designed it and built it with Claude. It's a single HTML file, with no account and no server. What you log stays in your browser.
